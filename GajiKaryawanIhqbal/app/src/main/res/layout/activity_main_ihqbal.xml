@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".MainActivityIhqbal"
+    tools:ignore="HardcodedText"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="MENU UTAMA"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Aplikasi Perhitungan Gaji Karyawan"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnInfoGajiIhqbal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1565C0"
+        android:textColor="#FFFFFF"
+        android:text="Info Gaji Karyawan" />
+
+    <Button
+        android:id="@+id/btnPetunjukIhqbal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1565C0"
+        android:textColor="#FFFFFF"
+        android:text="Petunjuk Penggunaan" />
+
+    <Button
+        android:id="@+id/btnTentangIhqbal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1565C0"
+        android:textColor="#FFFFFF"
+        android:text="Tentang Aplikasi" />
+
+    <Button
+        android:id="@+id/btnExitIhqbal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#C62828"
+        android:textColor="#FFFFFF"
+        android:text="Exit" />
+</LinearLayout>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASCII Lyric Player - Video Match</title>
+<style>
+  :root { --bg:#000; --ink:#eee; --dim:#8a8a8a; --line:#333; --accent:#f2e03d; }
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    overflow: hidden;
+  }
+  #stage { display: block; width: 100%; height: 100%; }
+  #hud {
+    position: fixed;
+    bottom: 12px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--dim);
+    pointer-events: none;
+    z-index: 5;
+  }
+  #toggle {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    background: rgba(17, 17, 17, 0.85);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    z-index: 10;
+  }
+  #panel {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 16px;
+    box-sizing: border-box;
+    z-index: 20;
+  }
+  #panel.hidden { display: none; }
+  .card {
+    width: min(540px, 100%);
+    max-height: 100%;
+    overflow: auto;
+    background: #0c0c0c;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px;
+    box-sizing: border-box;
+  }
+  h1 { font-size: 18px; margin: 0 0 6px; }
+  p.note { margin: 0 0 12px; font-size: 13px; color: var(--dim); line-height: 1.5; }
+  label.file, button.btn {
+    display: inline-block;
+    background: #1a1a1a;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  button.main {
+    background: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+  input[type=file] { display: none; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  #status { margin-top: 10px; font-size: 13px; color: var(--dim); }
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<audio id="audio"></audio>
+<div id="hud"></div>
+<button id="toggle">Panel</button>
+
+<section id="panel" class="hidden">
+  <div class="card">
+    <h1>ASCII Lyric Player (Full Video Version)</h1>
+    <p class="note">Seluruh adegan animasi, transisi flash/blur, warna per kata, dan urutan lirik disamakan persis dengan video. Klik <b>Putar Simulasi</b> atau unggah file audio lagu Anda.</p>
+    <div class="row">
+      <label class="file">Pilih File Audio Lagu<input type="file" id="file" accept="audio/*,video/*"></label>
+    </div>
+    <div class="row">
+      <button class="btn main" id="playSim">Putar Simulasi</button>
+      <button class="btn" id="playAudio">Putar dgn Audio</button>
+    </div>
+    <div id="status"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

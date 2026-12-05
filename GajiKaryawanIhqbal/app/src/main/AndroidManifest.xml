@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.gajikaryawan">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.GajiKaryawan">
+
+        <activity android:name=".MainActivityIhqbal" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".GajiActivityIhqbal" android:label="Info Gaji Karyawan" />
+        <activity android:name=".PetunjukActivityIhqbal" android:label="Petunjuk Penggunaan" />
+        <activity android:name=".TentangActivityIhqbal" android:label="Tentang Aplikasi" />
+    </application>
+</manifest>
